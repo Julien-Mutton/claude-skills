@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "julien-skills",
+  "description": "Julien's collection of Claude Code skills for becoming a stronger developer.",
+  "owner": {
+    "name": "Julien Mutton",
+    "email": "julienmutton@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "mentor-mode",
+      "description": "Socratic mentor mode: when active, Claude guides you to write the solution yourself with questions, high-level approach surveys, and escalating hints — and never writes the code or reveals the full answer. Use when you want to learn by doing instead of being handed solutions.",
+      "author": {
+        "name": "Julien Mutton",
+        "email": "julienmutton@gmail.com"
+      },
+      "source": "./plugins/mentor-mode",
+      "category": "learning"
+    }
+  ]
+}

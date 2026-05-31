@@ -1,0 +1,9 @@
+{
+  "name": "mentor-mode",
+  "description": "Socratic mentor mode: when active, Claude guides you to write the solution yourself with questions, high-level approach surveys, and escalating hints — and never writes the code or reveals the full answer. Use when you want to learn by doing instead of being handed solutions.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Julien Mutton",
+    "email": "julienmutton@gmail.com"
+  }
+}
